@@ -2,7 +2,7 @@
 
 - Game slug: `collapse-puzzle`
 - Output root (absolute): `C:\Work\Game-dev\collapse-puzzle\.docs\gameplan\`
-- Repository: `https://github.com/WaterWheelSite/collapse-puzzle` (private, branch `main`)
+- Repository: `https://github.com/WaterWheelSite/collapse-puzzle` (public, branch `main`)
 - Preset: **Standard** (ASM-001; DEC-001)
 - Mode: **one-go** — Checkpoints 1–3 completed internally in this run without waiting for `"continue"`, as the user explicitly authorized no approvals and requested the complete design + implementing plan in one go.
 - Date: 2026-12-24

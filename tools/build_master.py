@@ -26,7 +26,7 @@ md = f"""# GAME-DESIGN — Collapse Puzzle: The World Beneath the Ruins
 |---|---|
 | Game title | **Collapse Puzzle — The World Beneath the Ruins** |
 | Slug | `collapse-puzzle` |
-| Repository | `https://github.com/WaterWheelSite/collapse-puzzle` (private, branch `main`) |
+| Repository | `https://github.com/WaterWheelSite/collapse-puzzle` (public, branch `main`) |
 | Output root | `C:\\Work\\Game-dev\\collapse-puzzle\\.docs\\gameplan\\` |
 | Preset | **Standard** (ASM-001; DEC-001) |
 | Package version | 1.0.0 (Gates 1, 2, 3 and 5 complete at design level; Gates 4 and 6 honestly `HOLD`) |
@@ -37,7 +37,7 @@ md = f"""# GAME-DESIGN — Collapse Puzzle: The World Beneath the Ruins
 | Owning files | Each section owns its rules and numbers; this document is the complete master snapshot rebuilt at handoff. If this snapshot and an owning file disagree, the owning file wins and the snapshot must be rebuilt. |
 | Status line | **Design complete. Prototype result: `HOLD — awaiting prototype test results`. Release readiness: `HOLD — verification pending`.** |
 
-**Build state:** No Unity project, build, automated test execution, moderated playtest, performance run or legal/trademark/rating sign-off exists in this session. Gates 1, 2, 3 and 5 pass at design level; Gates 4 and 6 are recorded with honest `HOLD` evidence status. The package is delivered under `collapse-puzzle/.docs/gameplan/` and published to the new private repository `WaterWheelSite/collapse-puzzle`.
+**Build state:** No Unity project, build, automated test execution, moderated playtest, performance run or legal/trademark/rating sign-off exists in this session. Gates 1, 2, 3 and 5 pass at design level; Gates 4 and 6 are recorded with honest `HOLD` evidence status. The package is delivered under `collapse-puzzle/.docs/gameplan/` and published to the public repository `WaterWheelSite/collapse-puzzle`.
 
 ---
 
@@ -292,7 +292,7 @@ Structure Sense; Extract Key Support; Place & Brace; Heave Counterweight; Contro
 | `registers/requirements.md` | 32 (`REQ-001..REQ-032`) | P0–P2; all atomic, measurable, linked to tests; status `Specified` (execution `HOLD`). |
 | `registers/id-registry.md` | Generated from all package IDs | Types/counts listed inside; every entity ID has owning file, reference count, status `Specified` or `Planned`. |
 | `registers/assumptions.md` | 24 (`ASM-001..ASM-024`) | All `Open` pending confirmation/measurement; key: Standard preset, Windows/Deck, premium no-ads/no-IAP, audience 10+, 24 levels, team 6–8/14–18 months, Unity 6 LTS URP 3D, 3D meshes on 2D plane, domain constants, scale, par, hazard timers, assist, hints, save, perf budgets, art/audio approach, English, no telemetry, no difficulty selector, production rate, prototype, pricing, narrative scope. |
-| `registers/decision-log.md` | 18 (`DEC-001..DEC-018`) | Standard/one-go/separate repo; private repo; real 3D meshes 2.5D; deterministic structural graph; 24-level scope; Windows/Steam/Deck premium; Open/Hold endings + legacy flags; seals not stars; no shipped analytics; English only; art direction; free hints/undo/assist; action-log resume; 24 Echo + 3 Steward; reuse findings; prototype 3-level greybox; conservative policy register; audio direction. |
+| `registers/decision-log.md` | 18 (`DEC-001..DEC-018`) | Standard/one-go/separate repo; new repo under WaterWheelSite (initially private, made public 2026-12-24 at user request); real 3D meshes 2.5D; deterministic structural graph; 24-level scope; Windows/Steam/Deck premium; Open/Hold endings + legacy flags; seals not stars; no shipped analytics; English only; art direction; free hints/undo/assist; action-log resume; 24 Echo + 3 Steward; reuse findings; prototype 3-level greybox; conservative policy register; audio direction. |
 | `registers/open-questions.md` | 12 (`OQ-001..OQ-012`) | Name/trademark, team/budget, pipeline lane, prototype result, age rating, Deck verification, legacy epilogue scope, price/demo, screen-reader bridge, legal/font/trademark review, vendor budget, post-launch languages. |
 | `registers/risk-register.md` | 16 active (`RSK-001..RSK-016`) | Sense readability, collapse pacing, unfair hazard, difficulty spikes, 3D scope, Deck/min-spec perf, determinism drift, save/replay corruption, a11y defects, narrative tone/twist, scope creep, platform policy change, hint DAG gaps, debris physics instability, gameplay vs lighting readability, vendor budget. |
 | `registers/policy-register.md` | 13 (`POL-001..POL-013`) | Source URL, date recorded, conservative value, owner, review date; all require current-policy verification at submission. |
@@ -326,7 +326,7 @@ Every manifest row is `Written` or `N/A — reason`; no empty placeholder files 
 
 - **Assumptions to confirm:** `ASM-001..ASM-024`, especially Standard preset, Windows/Steam + Deck target, premium pricing ($19.99 assumed), 24-level scope, 3D-mesh 2.5D representation, Unity 6 LTS/URP 3D baseline, tuning constants (`PARAM-*`), 4–6 h length, 6–8 person team / $420k–$680k envelope, English-only, no shipped telemetry, no difficulty selector.
 - **Open questions:** OQ-001 name/trademark, OQ-002 team/budget, OQ-003 pipeline lane, OQ-004 prototype result, OQ-005 age rating, OQ-006 Deck verification, OQ-007 legacy epilogue scope, OQ-008 price/demo plan, OQ-009 screen-reader bridge, OQ-010 legal/font/trademark review, OQ-011 vendor budget, OQ-012 post-launch languages.
-- **Decisions:** `DEC-001..DEC-018` in `registers/decision-log.md`; `DEC-002` records private repo creation under `WaterWheelSite` (the account's WaterWheel organization), separate from the existing Laser Escape workspace package.
+- **Decisions:** `DEC-001..DEC-018` in `registers/decision-log.md`; `DEC-002` records repository creation under `WaterWheelSite` (the account's WaterWheel organization), separate from the existing Laser Escape workspace package; the repository was made public on 2026-12-24 at the user's request.
 - **Risks:** 16 active `RSK-001..RSK-016`, owners and mitigations in `registers/risk-register.md`.
 - **Policy:** 13 `POL-001..POL-013`, conservative values, all re-verify at submission.
 
@@ -334,7 +334,7 @@ Every manifest row is `Written` or `N/A — reason`; no empty placeholder files 
 
 ## 22. Final self-check
 
-- [x] Output root resolved to `C:\\Work\\Game-dev\\collapse-puzzle\\.docs\\gameplan\\` and recorded in `PROGRESS.md`; existing Laser Escape `.docs/gameplan/` untouched; new private repository `WaterWheelSite/collapse-puzzle` created (DEC-002).
+- [x] Output root resolved to `C:\\Work\\Game-dev\\collapse-puzzle\\.docs\\gameplan\\` and recorded in `PROGRESS.md`; existing Laser Escape `.docs/gameplan/` untouched; new repository `WaterWheelSite/collapse-puzzle` created and made public (DEC-002; public since 2026-12-24).
 - [x] Gates processed in three checkpoints (Profile, Design, Prototype/handoff); one-go mode made no `"continue"` waits; Gate 4 and Gate 6 recorded honestly as `HOLD` with required verification items.
 - [x] Every Deliverable Manifest item is `Written` or `N/A — reason`; all active modules have their files; inactive modules marked N/A with reason.
 - [x] All registers current: 32 REQs, 24 ASMs, 18 DECs, 12 OQs, 16 RSKs, 13 POLs, 60 ETHs, 86 TCs, 23 DMs, 19 screens, 24 levels, 32 STBs, 98 traceability links; Ethics Audit 60 PASS, 0 open FIX at design stage.
@@ -342,7 +342,7 @@ Every manifest row is `Written` or `N/A — reason`; no empty placeholder files 
 - [x] `GAME-DESIGN.md` is the complete current master snapshot; `asset-engine.md` has {total_prompts} prompt rows + 2 source-only fonts, coverage PASS, missing 0, prompt check failures 0, zero `TEMP-ASSET` rows.
 - [x] Level data real: 24/24 `collapse-level/1` files validate and 24/24 canonical solutions replay; Steward counterfactuals fail without the optional brace as designed; 4-deep chain levels exist.
 - [x] No fabricated build, test, playtest, rating, licence, trademark or performance result; required evidence is assigned to owners and milestones in `PROGRESS.md`, `test-notes.md` §6 and `release-legal.md`.
-- [x] Repository `WaterWheelSite/collapse-puzzle` (private) contains the package pushed to `main`; no Claude branding or attribution in repository files or commit messages per user preference.
+- [x] Repository `WaterWheelSite/collapse-puzzle` (public) contains the package pushed to `main`; no Claude branding or attribution in repository files or commit messages per user preference.
 
 **Handoff:** Design and implementation plan complete. Next owner actions: review/confirm `ASM-001..ASM-024`, bootstrap Unity 6000.x LTS and pin versions, run the 3-level prototype Gate 4 playtest (`OQ-004`), then proceed to vertical slice and resolve remaining OQs by milestone. Prototype and release statuses remain `HOLD` until real evidence exists.
 """

@@ -9,7 +9,7 @@ Source brief: user message "Collapse Puzzle — The World Beneath the Ruins" (FA
 
 - Working title: **Collapse Puzzle — The World Beneath the Ruins**
 - One-line concept: A 2.5D side-view story puzzle adventure in which Ruin, a small stone creature who can read the hidden load paths of ancient structures, dismantles them in controlled sequences to reveal the living civilizations buried beneath the ruined world of Fallen.
-- Repository: `WaterWheelSite/collapse-puzzle` (private, created 2026-12-24; DEC-002).
+- Repository: `WaterWheelSite/collapse-puzzle` (public, created 2026-12-24; DEC-002).
 - Profile version: 1.0 (Gate 1 complete; Standard design package delivered in the same one-go run).
 - Status: design package complete (Gates 1–3 and 5); prototype and release verification `HOLD` pending real build evidence.
 
