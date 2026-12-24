@@ -1,0 +1,116 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-02-01",
+  "chapter": "CHAP-02",
+  "index": 1,
+  "titleKey": "level.LVL-02-01.title",
+  "title": "Rootbound Gate",
+  "tier": "Easy",
+  "type": "Standard",
+  "estimatedMinutes": 4,
+  "parActions": 2,
+  "failEnabled": false,
+  "hazardsEnabled": false,
+  "music": "MUS-004",
+  "storyBefore": [
+    "STB-007"
+  ],
+  "storyAfter": [],
+  "echoTablet": "ECHO-02-01",
+  "archiveEntry": "ARC-007",
+  "stewardGoal": null,
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0201-A",
+      "name": "Rootbound Gate",
+      "revealCapId": "CAP-STR-0201-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_a"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0201_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0201_a",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_a",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "A-L1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0201-H",
+      "accepts": "hinge",
+      "targetSpanId": "A1",
+      "side": "R",
+      "capacity": 0
+    }
+  ],
+  "chainLinks": [],
+  "counterweights": [],
+  "hazards": [],
+  "goals": {
+    "requiredReveals": [
+      "STR-0201-A"
+    ],
+    "requiredPaths": [
+      "bridge_0201_a"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0201-H"
+    },
+    {
+      "action": "extract",
+      "object": "key_a"
+    }
+  ],
+  "referenceActions": 2
+}

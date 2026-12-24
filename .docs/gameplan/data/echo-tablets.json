@@ -1,0 +1,173 @@
+{
+  "schema": "collapse-echoes/1",
+  "items": [
+    {
+      "id": "ECHO-01-01",
+      "level": "LVL-01-01",
+      "archive": "ARC-001",
+      "title": "The First Stone",
+      "text": "A palm-sized pebble hums where the arch meets the floor. Chisel marks on its underside match the seam glowing in Ruin's chest: it was cut from the same quarry, long before the city learned to fall."
+    },
+    {
+      "id": "ECHO-01-02",
+      "level": "LVL-01-02",
+      "archive": "ARC-002",
+      "title": "Hinge Law",
+      "text": "A builder's note is scratched into the pivot: 'A gate should know which way it opens.' The hinge is older than the wall and has been turned many times."
+    },
+    {
+      "id": "ECHO-01-03",
+      "level": "LVL-01-03",
+      "archive": "ARC-003",
+      "title": "Coupler Song",
+      "text": "The chain coupler is wrapped with a faded blue cord. When one pillar leans, the cord tightens and sings a single low note to warn the span above."
+    },
+    {
+      "id": "ECHO-01-04",
+      "level": "LVL-01-04",
+      "archive": "ARC-004",
+      "title": "Listeners' Guild",
+      "text": "The Listening Arch was built by masons who tested every room by sound. They left a brace socket at every gallery so a falling arch would never take a quiet place with it."
+    },
+    {
+      "id": "ECHO-01-05",
+      "level": "LVL-01-05",
+      "archive": "ARC-005",
+      "title": "Weight Ledger",
+      "text": "A tally on the trestle counts counterweights by the season. The numbers grow larger each generation, then stop at a line that simply reads: 'Enough.'"
+    },
+    {
+      "id": "ECHO-01-06",
+      "level": "LVL-01-06",
+      "archive": "ARC-006",
+      "title": "Grove Ledger",
+      "text": "Roots thread through the tower's foundation. The forest did not grow here by accident; the first builders brought soil and seed down with them and braced the grove before they raised the city."
+    },
+    {
+      "id": "ECHO-02-01",
+      "level": "LVL-02-01",
+      "archive": "ARC-007",
+      "title": "Rootbound Gate",
+      "text": "The gate's roots are not eating the stone. They are holding the lintel together where an old crack runs through it, and they pull tighter when Ruin approaches."
+    },
+    {
+      "id": "ECHO-02-02",
+      "level": "LVL-02-02",
+      "archive": "ARC-008",
+      "title": "Sunken Rail",
+      "text": "A rail bed runs under the forest floor. The sleepers are carved with two sets of marks: one from the city above, one from the city below, meeting in the middle."
+    },
+    {
+      "id": "ECHO-02-03",
+      "level": "LVL-02-03",
+      "archive": "ARC-009",
+      "title": "Well Seals",
+      "text": "Each well seal is stamped with a handprint and a wave. The instructions are simple: 'Keep the low path dry. The lanterns below burn in the dark.'"
+    },
+    {
+      "id": "ECHO-02-04",
+      "level": "LVL-02-04",
+      "archive": "ARC-010",
+      "title": "Glimmer Grove",
+      "text": "Tiny moths rest on every warm stone. Wick's wings brighten as they pass. Somewhere below, a child's carved lantern hangs from a root, still glowing."
+    },
+    {
+      "id": "ECHO-02-05",
+      "level": "LVL-02-05",
+      "archive": "ARC-011",
+      "title": "Hanging Street",
+      "text": "Laundry lines still cross the street, though the cloth has turned to stone. Doorways are open. Chairs are pulled close around cold hearths."
+    },
+    {
+      "id": "ECHO-02-06",
+      "level": "LVL-02-06",
+      "archive": "ARC-012",
+      "title": "Mural Gallery",
+      "text": "The gallery walls show the same scene in six hands and six styles: people climbing down with tools while others hammer above. They are not fleeing. They are building."
+    },
+    {
+      "id": "ECHO-03-01",
+      "level": "LVL-03-01",
+      "archive": "ARC-013",
+      "title": "Sleepers' Junction",
+      "text": "The railway platform clock is stopped at an hour that does not exist. Beside it, a timetable lists one daily departure: 'Down, when the weight is too much.'"
+    },
+    {
+      "id": "ECHO-03-02",
+      "level": "LVL-03-02",
+      "archive": "ARC-014",
+      "title": "Tilted Carriage",
+      "text": "Inside the carriage, crates are packed with seed, cloth, tools and children's carvings. A luggage tag reads: 'For whoever wakes next.'"
+    },
+    {
+      "id": "ECHO-03-03",
+      "level": "LVL-03-03",
+      "archive": "ARC-015",
+      "title": "Words in the Wall",
+      "text": "The inscription lists the same law in four languages: 'We do not fall because we are broken. We fall so the next floor may stand.'"
+    },
+    {
+      "id": "ECHO-03-04",
+      "level": "LVL-03-04",
+      "archive": "ARC-016",
+      "title": "Echo Cistern",
+      "text": "The cistern is dry now. A ring of small handprints circles the basin at exactly the height of a child standing on tiptoe."
+    },
+    {
+      "id": "ECHO-03-05",
+      "level": "LVL-03-05",
+      "archive": "ARC-017",
+      "title": "Stair of Nine Pillars",
+      "text": "Nine pillars mark nine generations. Each carries a name and a single number: the load it was built to bear. The last is shaped and waiting for its number."
+    },
+    {
+      "id": "ECHO-03-06",
+      "level": "LVL-03-06",
+      "archive": "ARC-018",
+      "title": "Memory Loom",
+      "text": "Inside the Colossus, a loom sits whole in the dark. Its half-finished tapestry shows all four layers of the world woven into one cloth, with a small stone figure at the centre."
+    },
+    {
+      "id": "ECHO-04-01",
+      "level": "LVL-04-01",
+      "archive": "ARC-019",
+      "title": "Weight of the World",
+      "text": "The world's weight is not a punishment. It is a question the First Builders wrote into stone: how much can one floor carry, and who will choose to carry it?"
+    },
+    {
+      "id": "ECHO-04-02",
+      "level": "LVL-04-02",
+      "archive": "ARC-020",
+      "title": "Keystone Gallery",
+      "text": "A row of keystones rests in waiting sockets, each carved with a different hand. The builders never meant one person to hold the last foundation alone."
+    },
+    {
+      "id": "ECHO-04-03",
+      "level": "LVL-04-03",
+      "archive": "ARC-021",
+      "title": "Fault Line",
+      "text": "The fault is old, older than the city. The builders built around it, then over it, then hid it. The crack itself is quiet and patient."
+    },
+    {
+      "id": "ECHO-04-04",
+      "level": "LVL-04-04",
+      "archive": "ARC-022",
+      "title": "The First Garden",
+      "text": "The deepest chamber is not a vault. Warm light falls on moss, ferns and a shallow pool. The first builders did not build a prison beneath the world; they built a garden and asked their descendants to keep it safe."
+    },
+    {
+      "id": "ECHO-04-05",
+      "level": "LVL-04-05",
+      "archive": "ARC-023",
+      "title": "The Last Buttress",
+      "text": "The last buttress holds two things at once: the weight above and the garden below. Its stones are warm where the roots touch them, and cool where the city presses down."
+    },
+    {
+      "id": "ECHO-04-06",
+      "level": "LVL-04-06",
+      "archive": "ARC-024",
+      "title": "The Last Foundation",
+      "text": "The Foundation is a handshake between two generations. Hold it, and the layers remain as they are, safe and separate. Open it, and the garden rises to meet the sky. Both are ways of keeping faith."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-01-02",
+  "chapter": "CHAP-01",
+  "index": 2,
+  "titleKey": "level.LVL-01-02.title",
+  "title": "The Leaning Lintel",
+  "tier": "Tutorial",
+  "type": "Tutorial",
+  "estimatedMinutes": 3,
+  "parActions": 1,
+  "failEnabled": false,
+  "hazardsEnabled": false,
+  "music": "MUS-003",
+  "storyBefore": [
+    "STB-002"
+  ],
+  "storyAfter": [],
+  "echoTablet": "ECHO-01-02",
+  "archiveEntry": "ARC-002",
+  "stewardGoal": null,
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0102-A",
+      "name": "Leaning Lintel",
+      "revealCapId": "CAP-STR-0102-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_a"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0102",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0102",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_a",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "A-L1"
+    }
+  ],
+  "sockets": [],
+  "chainLinks": [],
+  "counterweights": [],
+  "hazards": [],
+  "goals": {
+    "requiredReveals": [
+      "STR-0102-A"
+    ],
+    "requiredPaths": [
+      "bridge_0102"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "extract",
+      "object": "key_a"
+    }
+  ],
+  "referenceActions": 1
+}

@@ -1,0 +1,300 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-01-06",
+  "chapter": "CHAP-01",
+  "index": 6,
+  "titleKey": "level.LVL-01-06.title",
+  "title": "The First Light Tower",
+  "tier": "Hard",
+  "type": "Story",
+  "estimatedMinutes": 7,
+  "parActions": 4,
+  "failEnabled": false,
+  "hazardsEnabled": false,
+  "music": "MUS-003",
+  "storyBefore": [
+    "STB-006"
+  ],
+  "storyAfter": [
+    "STB-025"
+  ],
+  "echoTablet": "ECHO-01-06",
+  "archiveEntry": "ARC-006",
+  "stewardGoal": {
+    "id": "LEGACY-FOREST",
+    "label": "Preserve the Grove Arch",
+    "targetStructureId": "STR-0106-D",
+    "braceObjectId": "brace_steward",
+    "socketId": "SOC-0106-S"
+  },
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0106-A",
+      "name": "West Buttress",
+      "revealCapId": "CAP-STR-0106-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_a"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0106_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "platform",
+              "landingSlot": "platform_0106_a",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0106-B",
+      "name": "First Light Tower",
+      "revealCapId": "CAP-STR-0106-B",
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 5,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 3,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_b"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0106_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0106_b",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-B1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0106-C",
+      "name": "Tower Crown",
+      "revealCapId": "CAP-STR-0106-C",
+      "spans": [
+        {
+          "id": "C1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "C-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "C-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0106_c",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0106_c",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-C1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0106-D",
+      "name": "Grove Arch",
+      "revealCapId": null,
+      "spans": [
+        {
+          "id": "D1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "D-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "D-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0106_d",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0106_dr",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": null,
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_a",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "A-L1"
+    },
+    {
+      "id": "key_b",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "B-R1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    },
+    {
+      "id": "brace_steward",
+      "kind": "brace",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0106-H",
+      "accepts": "hinge",
+      "targetSpanId": "B1",
+      "side": "L",
+      "capacity": 0
+    },
+    {
+      "id": "SOC-0106-S",
+      "accepts": "brace",
+      "targetSpanId": "D1",
+      "side": "R",
+      "capacity": 2
+    }
+  ],
+  "chainLinks": [
+    {
+      "id": "LNK-0106-1",
+      "parentStructureId": "STR-0106-B",
+      "parentSpanId": "B1",
+      "targetStructureId": "STR-0106-C",
+      "targetSpanId": "C1",
+      "loseSupportId": "C-L1"
+    },
+    {
+      "id": "LNK-0106-2",
+      "parentStructureId": "STR-0106-B",
+      "parentSpanId": "B1",
+      "targetStructureId": "STR-0106-D",
+      "targetSpanId": "D1",
+      "loseSupportId": "D-R1"
+    }
+  ],
+  "counterweights": [],
+  "hazards": [],
+  "goals": {
+    "requiredReveals": [
+      "STR-0106-A",
+      "STR-0106-B",
+      "STR-0106-C"
+    ],
+    "requiredPaths": [
+      "platform_0106_a",
+      "bridge_0106_b",
+      "bridge_0106_c"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "extract",
+      "object": "key_a"
+    },
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0106-H"
+    },
+    {
+      "action": "pickup",
+      "object": "brace_steward"
+    },
+    {
+      "action": "place",
+      "object": "brace_steward",
+      "socket": "SOC-0106-S"
+    },
+    {
+      "action": "extract",
+      "object": "key_b"
+    }
+  ],
+  "referenceActions": 4
+}

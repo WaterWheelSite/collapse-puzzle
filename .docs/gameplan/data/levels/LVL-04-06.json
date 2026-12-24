@@ -1,0 +1,521 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-04-06",
+  "chapter": "CHAP-04",
+  "index": 6,
+  "titleKey": "level.LVL-04-06.title",
+  "title": "The Last Foundation",
+  "tier": "Expert",
+  "type": "Finale",
+  "estimatedMinutes": 11,
+  "parActions": 6,
+  "failEnabled": true,
+  "hazardsEnabled": false,
+  "music": "MUS-010",
+  "storyBefore": [
+    "STB-024"
+  ],
+  "storyAfter": [
+    "STB-028"
+  ],
+  "echoTablet": "ECHO-04-06",
+  "archiveEntry": "ARC-024",
+  "stewardGoal": null,
+  "endingChoice": true,
+  "structures": [
+    {
+      "id": "STR-0406-A",
+      "name": "Outer West Buttress",
+      "revealCapId": "CAP-STR-0406-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 1,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0406_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0406_a",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0406-B",
+      "name": "West Gallery",
+      "revealCapId": "CAP-STR-0406-B",
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "L",
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0406_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0406_b",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-B1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0406-C",
+      "name": "Lower Foundation Ring",
+      "revealCapId": "CAP-STR-0406-C",
+      "spans": [
+        {
+          "id": "C1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "C-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "C-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0406_c",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0406_c",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-C1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0406-D",
+      "name": "Upper Foundation Ring",
+      "revealCapId": "CAP-STR-0406-D",
+      "spans": [
+        {
+          "id": "D1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "D-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "D-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "L",
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0406_d",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0406_d",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-D1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0406-E",
+      "name": "Keystone Gallery",
+      "revealCapId": "CAP-STR-0406-E",
+      "spans": [
+        {
+          "id": "E1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "E-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "E-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_e"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0406_e",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0406_e",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-E1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0406-F",
+      "name": "Foundation Core Cap",
+      "revealCapId": "CAP-STR-0406-F",
+      "spans": [
+        {
+          "id": "F1",
+          "selfWeight": 5,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "F-L1",
+              "side": "L",
+              "capacity": 3,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "F-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0406_f",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0406_f",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-F1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0406-G",
+      "name": "Counterweight Anchor",
+      "revealCapId": "CAP-STR-0406-G",
+      "spans": [
+        {
+          "id": "G1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "G-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "G-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0406_g",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0406_g",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-G1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0406-H",
+      "name": "Core Lip",
+      "revealCapId": "CAP-STR-0406-H",
+      "spans": [
+        {
+          "id": "H1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "H-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "H-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_h"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0406_h",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0406_h",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-H1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_e",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "E-R1"
+    },
+    {
+      "id": "key_h",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "H-R1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    },
+    {
+      "id": "fulcrum_b",
+      "kind": "fulcrum",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0406-H1",
+      "accepts": "hinge",
+      "targetSpanId": "E1",
+      "side": "L",
+      "capacity": 0
+    },
+    {
+      "id": "SOC-0406-H2",
+      "accepts": "hinge",
+      "targetSpanId": "H1",
+      "side": "L",
+      "capacity": 0
+    }
+  ],
+  "chainLinks": [
+    {
+      "id": "LNK-0406-1",
+      "parentStructureId": "STR-0406-A",
+      "parentSpanId": "A1",
+      "targetStructureId": "STR-0406-B",
+      "targetSpanId": "B1",
+      "loseSupportId": "B-L1"
+    },
+    {
+      "id": "LNK-0406-2",
+      "parentStructureId": "STR-0406-B",
+      "parentSpanId": "B1",
+      "targetStructureId": "STR-0406-C",
+      "targetSpanId": "C1",
+      "loseSupportId": "C-R1"
+    },
+    {
+      "id": "LNK-0406-3",
+      "parentStructureId": "STR-0406-C",
+      "parentSpanId": "C1",
+      "targetStructureId": "STR-0406-D",
+      "targetSpanId": "D1",
+      "loseSupportId": "D-L1"
+    },
+    {
+      "id": "LNK-0406-4",
+      "parentStructureId": "STR-0406-E",
+      "parentSpanId": "E1",
+      "targetStructureId": "STR-0406-F",
+      "targetSpanId": "F1",
+      "loseSupportId": "F-R1"
+    }
+  ],
+  "counterweights": [
+    {
+      "id": "cw_a",
+      "weight": 3,
+      "slotIndices": [
+        0,
+        1
+      ],
+      "loads": {
+        "0": null,
+        "1": "A1"
+      },
+      "startSlot": 0
+    },
+    {
+      "id": "cw_b",
+      "weight": 3,
+      "slotIndices": [
+        0,
+        1
+      ],
+      "loads": {
+        "0": null,
+        "1": "G1"
+      },
+      "startSlot": 0
+    }
+  ],
+  "hazards": [],
+  "goals": {
+    "requiredReveals": [
+      "STR-0406-A",
+      "STR-0406-B",
+      "STR-0406-C",
+      "STR-0406-D",
+      "STR-0406-E",
+      "STR-0406-F",
+      "STR-0406-G",
+      "STR-0406-H"
+    ],
+    "requiredPaths": [
+      "bridge_0406_a",
+      "bridge_0406_b",
+      "bridge_0406_c",
+      "bridge_0406_d",
+      "bridge_0406_e",
+      "bridge_0406_f",
+      "bridge_0406_g",
+      "bridge_0406_h"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "heave",
+      "object": "cw_a",
+      "toSlot": 1
+    },
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0406-H1"
+    },
+    {
+      "action": "extract",
+      "object": "key_e"
+    },
+    {
+      "action": "heave",
+      "object": "cw_b",
+      "toSlot": 1
+    },
+    {
+      "action": "pickup",
+      "object": "fulcrum_b"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_b",
+      "socket": "SOC-0406-H2"
+    },
+    {
+      "action": "extract",
+      "object": "key_h"
+    }
+  ],
+  "referenceActions": 6
+}

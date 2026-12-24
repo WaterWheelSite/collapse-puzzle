@@ -1,0 +1,330 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-02-05",
+  "chapter": "CHAP-02",
+  "index": 5,
+  "titleKey": "level.LVL-02-05.title",
+  "title": "The Hanging Street",
+  "tier": "Hard",
+  "type": "Standard",
+  "estimatedMinutes": 6,
+  "parActions": 3,
+  "failEnabled": true,
+  "hazardsEnabled": true,
+  "music": "MUS-004",
+  "storyBefore": [
+    "STB-011"
+  ],
+  "storyAfter": [],
+  "echoTablet": "ECHO-02-05",
+  "archiveEntry": "ARC-011",
+  "stewardGoal": null,
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0205-A",
+      "name": "Street Arch",
+      "revealCapId": "CAP-STR-0205-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_a"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0205_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0205_a",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0205-B",
+      "name": "Hanging Terrace",
+      "revealCapId": "CAP-STR-0205-B",
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0205_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0205_b",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-B1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0205-C",
+      "name": "Lower Lane",
+      "revealCapId": "CAP-STR-0205-C",
+      "spans": [
+        {
+          "id": "C1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "C-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "C-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0205_c",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0205_c",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-C1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0205-D",
+      "name": "Rain Gallery",
+      "revealCapId": "CAP-STR-0205-D",
+      "spans": [
+        {
+          "id": "D1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "D-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "D-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "L",
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0205_d",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0205_d",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-D1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0205-E",
+      "name": "East Span",
+      "revealCapId": "CAP-STR-0205-E",
+      "spans": [
+        {
+          "id": "E1",
+          "selfWeight": 5,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "E-L1",
+              "side": "L",
+              "capacity": 3,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "E-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_e"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0205_e",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0205_haz",
+              "hazardLink": "HZ-0205-WATER"
+            }
+          },
+          "revealCapId": "CAP-E1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_a",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "A-L1"
+    },
+    {
+      "id": "key_e",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "E-R1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0205-H",
+      "accepts": "hinge",
+      "targetSpanId": "E1",
+      "side": "L",
+      "capacity": 0
+    }
+  ],
+  "chainLinks": [
+    {
+      "id": "LNK-0205-1",
+      "parentStructureId": "STR-0205-A",
+      "parentSpanId": "A1",
+      "targetStructureId": "STR-0205-B",
+      "targetSpanId": "B1",
+      "loseSupportId": "B-L1"
+    },
+    {
+      "id": "LNK-0205-2",
+      "parentStructureId": "STR-0205-B",
+      "parentSpanId": "B1",
+      "targetStructureId": "STR-0205-C",
+      "targetSpanId": "C1",
+      "loseSupportId": "C-R1"
+    },
+    {
+      "id": "LNK-0205-3",
+      "parentStructureId": "STR-0205-C",
+      "parentSpanId": "C1",
+      "targetStructureId": "STR-0205-D",
+      "targetSpanId": "D1",
+      "loseSupportId": "D-L1"
+    }
+  ],
+  "counterweights": [],
+  "hazards": [
+    {
+      "id": "HZ-0205-WATER",
+      "kind": "waterSeal",
+      "routeBlocking": true
+    }
+  ],
+  "goals": {
+    "requiredReveals": [
+      "STR-0205-A",
+      "STR-0205-B",
+      "STR-0205-C",
+      "STR-0205-D",
+      "STR-0205-E"
+    ],
+    "requiredPaths": [
+      "bridge_0205_a",
+      "bridge_0205_b",
+      "bridge_0205_c",
+      "bridge_0205_d",
+      "bridge_0205_e"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "extract",
+      "object": "key_a"
+    },
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0205-H"
+    },
+    {
+      "action": "extract",
+      "object": "key_e"
+    }
+  ],
+  "referenceActions": 3
+}

@@ -1,0 +1,176 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-02-03",
+  "chapter": "CHAP-02",
+  "index": 3,
+  "titleKey": "level.LVL-02-03.title",
+  "title": "Lantern Wells",
+  "tier": "Medium",
+  "type": "Standard",
+  "estimatedMinutes": 5,
+  "parActions": 3,
+  "failEnabled": true,
+  "hazardsEnabled": true,
+  "music": "MUS-004",
+  "storyBefore": [
+    "STB-009"
+  ],
+  "storyAfter": [],
+  "echoTablet": "ECHO-02-03",
+  "archiveEntry": "ARC-009",
+  "stewardGoal": null,
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0203-A",
+      "name": "Well Arch",
+      "revealCapId": "CAP-STR-0203-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_a"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0203_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0203_haz_a",
+              "hazardLink": "HZ-0203-WATER"
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0203-B",
+      "name": "Cistern Span",
+      "revealCapId": "CAP-STR-0203-B",
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_b"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0203_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0203_haz_b",
+              "hazardLink": "HZ-0203-WATER"
+            }
+          },
+          "revealCapId": "CAP-B1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_a",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "A-L1"
+    },
+    {
+      "id": "key_b",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "B-R1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0203-H",
+      "accepts": "hinge",
+      "targetSpanId": "B1",
+      "side": "L",
+      "capacity": 0
+    }
+  ],
+  "chainLinks": [],
+  "counterweights": [],
+  "hazards": [
+    {
+      "id": "HZ-0203-WATER",
+      "kind": "waterSeal",
+      "routeBlocking": true
+    }
+  ],
+  "goals": {
+    "requiredReveals": [
+      "STR-0203-A",
+      "STR-0203-B"
+    ],
+    "requiredPaths": [
+      "bridge_0203_a",
+      "bridge_0203_b"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0203-H"
+    },
+    {
+      "action": "extract",
+      "object": "key_b"
+    },
+    {
+      "action": "extract",
+      "object": "key_a"
+    }
+  ],
+  "referenceActions": 3
+}

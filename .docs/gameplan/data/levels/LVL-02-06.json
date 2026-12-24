@@ -1,0 +1,420 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-02-06",
+  "chapter": "CHAP-02",
+  "index": 6,
+  "titleKey": "level.LVL-02-06.title",
+  "title": "The Lantern Span",
+  "tier": "Hard",
+  "type": "Story",
+  "estimatedMinutes": 8,
+  "parActions": 5,
+  "failEnabled": true,
+  "hazardsEnabled": true,
+  "music": "MUS-004",
+  "storyBefore": [
+    "STB-012",
+    "STB-029"
+  ],
+  "storyAfter": [
+    "STB-026"
+  ],
+  "echoTablet": "ECHO-02-06",
+  "archiveEntry": "ARC-012",
+  "stewardGoal": {
+    "id": "LEGACY-GALLERY",
+    "label": "Preserve the Mural Gallery",
+    "targetStructureId": "STR-0206-D",
+    "braceObjectId": "brace_steward",
+    "socketId": "SOC-0206-S"
+  },
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0206-A",
+      "name": "Bridge Arch",
+      "revealCapId": "CAP-STR-0206-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_a"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0206_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0206_haz_a",
+              "hazardLink": "HZ-0206-NEST"
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0206-B",
+      "name": "Bridge Rib",
+      "revealCapId": "CAP-STR-0206-B",
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0206_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0206_b",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-B1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0206-C",
+      "name": "Lantern Deck",
+      "revealCapId": "CAP-STR-0206-C",
+      "spans": [
+        {
+          "id": "C1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "C-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "C-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0206_c",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0206_c",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-C1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0206-D",
+      "name": "Mural Gallery",
+      "revealCapId": null,
+      "spans": [
+        {
+          "id": "D1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "D-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "D-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0206_d",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0206_dr",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": null,
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0206-E",
+      "name": "East Lantern Span",
+      "revealCapId": "CAP-STR-0206-E",
+      "spans": [
+        {
+          "id": "E1",
+          "selfWeight": 5,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "E-L1",
+              "side": "L",
+              "capacity": 3,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "E-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_e"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0206_e",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0206_haz_e",
+              "hazardLink": "HZ-0206-NEST"
+            }
+          },
+          "revealCapId": "CAP-E1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0206-F",
+      "name": "South Lantern Span",
+      "revealCapId": "CAP-STR-0206-F",
+      "spans": [
+        {
+          "id": "F1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "F-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "F-R1",
+              "side": "R",
+              "capacity": 1,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0206_f",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0206_f",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-F1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_a",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "A-L1"
+    },
+    {
+      "id": "key_e",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "E-R1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    },
+    {
+      "id": "brace_steward",
+      "kind": "brace",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0206-H",
+      "accepts": "hinge",
+      "targetSpanId": "E1",
+      "side": "L",
+      "capacity": 0
+    },
+    {
+      "id": "SOC-0206-S",
+      "accepts": "brace",
+      "targetSpanId": "D1",
+      "side": "R",
+      "capacity": 2
+    }
+  ],
+  "chainLinks": [
+    {
+      "id": "LNK-0206-1",
+      "parentStructureId": "STR-0206-A",
+      "parentSpanId": "A1",
+      "targetStructureId": "STR-0206-B",
+      "targetSpanId": "B1",
+      "loseSupportId": "B-L1"
+    },
+    {
+      "id": "LNK-0206-2",
+      "parentStructureId": "STR-0206-B",
+      "parentSpanId": "B1",
+      "targetStructureId": "STR-0206-C",
+      "targetSpanId": "C1",
+      "loseSupportId": "C-R1"
+    },
+    {
+      "id": "LNK-0206-3",
+      "parentStructureId": "STR-0206-C",
+      "parentSpanId": "C1",
+      "targetStructureId": "STR-0206-D",
+      "targetSpanId": "D1",
+      "loseSupportId": "D-R1"
+    }
+  ],
+  "counterweights": [
+    {
+      "id": "cw_a",
+      "weight": 3,
+      "slotIndices": [
+        0,
+        1
+      ],
+      "loads": {
+        "0": null,
+        "1": "F1"
+      },
+      "startSlot": 0
+    }
+  ],
+  "hazards": [
+    {
+      "id": "HZ-0206-NEST",
+      "kind": "crawlerNest",
+      "routeBlocking": true
+    }
+  ],
+  "goals": {
+    "requiredReveals": [
+      "STR-0206-A",
+      "STR-0206-B",
+      "STR-0206-C",
+      "STR-0206-E",
+      "STR-0206-F"
+    ],
+    "requiredPaths": [
+      "bridge_0206_a",
+      "bridge_0206_b",
+      "bridge_0206_c",
+      "bridge_0206_e",
+      "bridge_0206_f"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "pickup",
+      "object": "brace_steward"
+    },
+    {
+      "action": "place",
+      "object": "brace_steward",
+      "socket": "SOC-0206-S"
+    },
+    {
+      "action": "extract",
+      "object": "key_a"
+    },
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0206-H"
+    },
+    {
+      "action": "extract",
+      "object": "key_e"
+    },
+    {
+      "action": "heave",
+      "object": "cw_a",
+      "toSlot": 1
+    }
+  ],
+  "referenceActions": 5
+}

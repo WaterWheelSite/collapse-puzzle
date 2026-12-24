@@ -1,0 +1,284 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-03-03",
+  "chapter": "CHAP-03",
+  "index": 3,
+  "titleKey": "level.LVL-03-03.title",
+  "title": "Words in the Wall",
+  "tier": "Medium",
+  "type": "Standard",
+  "estimatedMinutes": 5,
+  "parActions": 4,
+  "failEnabled": false,
+  "hazardsEnabled": false,
+  "music": "MUS-005",
+  "storyBefore": [
+    "STB-015"
+  ],
+  "storyAfter": [],
+  "echoTablet": "ECHO-03-03",
+  "archiveEntry": "ARC-015",
+  "stewardGoal": null,
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0303-A",
+      "name": "Inscription Arch",
+      "revealCapId": "CAP-STR-0303-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_a"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0303_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0303_a",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0303-B",
+      "name": "Wall Span",
+      "revealCapId": "CAP-STR-0303-B",
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0303_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0303_b",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-B1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0303-C",
+      "name": "Rubble Span",
+      "revealCapId": "CAP-STR-0303-C",
+      "spans": [
+        {
+          "id": "C1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "C-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "C-R1",
+              "side": "R",
+              "capacity": 1,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0303_c",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0303_c",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-C1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0303-D",
+      "name": "Script Span",
+      "revealCapId": "CAP-STR-0303-D",
+      "spans": [
+        {
+          "id": "D1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "D-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "D-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_d"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0303_d",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0303_d",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-D1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_a",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "A-L1"
+    },
+    {
+      "id": "key_d",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "D-R1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0303-H",
+      "accepts": "hinge",
+      "targetSpanId": "D1",
+      "side": "L",
+      "capacity": 0
+    }
+  ],
+  "chainLinks": [
+    {
+      "id": "LNK-0303-1",
+      "parentStructureId": "STR-0303-A",
+      "parentSpanId": "A1",
+      "targetStructureId": "STR-0303-B",
+      "targetSpanId": "B1",
+      "loseSupportId": "B-L1"
+    }
+  ],
+  "counterweights": [
+    {
+      "id": "cw_a",
+      "weight": 3,
+      "slotIndices": [
+        0,
+        1
+      ],
+      "loads": {
+        "0": null,
+        "1": "C1"
+      },
+      "startSlot": 0
+    }
+  ],
+  "hazards": [],
+  "goals": {
+    "requiredReveals": [
+      "STR-0303-A",
+      "STR-0303-B",
+      "STR-0303-C",
+      "STR-0303-D"
+    ],
+    "requiredPaths": [
+      "bridge_0303_a",
+      "bridge_0303_b",
+      "bridge_0303_c",
+      "bridge_0303_d"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "extract",
+      "object": "key_a"
+    },
+    {
+      "action": "heave",
+      "object": "cw_a",
+      "toSlot": 1
+    },
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0303-H"
+    },
+    {
+      "action": "extract",
+      "object": "key_d"
+    }
+  ],
+  "referenceActions": 4
+}

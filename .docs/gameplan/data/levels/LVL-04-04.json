@@ -1,0 +1,284 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-04-04",
+  "chapter": "CHAP-04",
+  "index": 4,
+  "titleKey": "level.LVL-04-04.title",
+  "title": "The First Garden",
+  "tier": "Easy",
+  "type": "Relax",
+  "estimatedMinutes": 5,
+  "parActions": 4,
+  "failEnabled": false,
+  "hazardsEnabled": false,
+  "music": "MUS-006",
+  "storyBefore": [
+    "STB-022"
+  ],
+  "storyAfter": [],
+  "echoTablet": "ECHO-04-04",
+  "archiveEntry": "ARC-022",
+  "stewardGoal": null,
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0404-A",
+      "name": "Garden Arch",
+      "revealCapId": "CAP-STR-0404-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_a"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0404_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0404_a",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0404-B",
+      "name": "Garden Terrace",
+      "revealCapId": "CAP-STR-0404-B",
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0404_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0404_b",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-B1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0404-C",
+      "name": "Root Trestle",
+      "revealCapId": "CAP-STR-0404-C",
+      "spans": [
+        {
+          "id": "C1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "C-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "C-R1",
+              "side": "R",
+              "capacity": 1,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0404_c",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0404_c",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-C1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0404-D",
+      "name": "Hearth Lip",
+      "revealCapId": "CAP-STR-0404-D",
+      "spans": [
+        {
+          "id": "D1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "D-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_d"
+            },
+            {
+              "id": "D-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0404_d",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0404_d",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-D1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_a",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "A-L1"
+    },
+    {
+      "id": "key_d",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "D-L1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0404-H",
+      "accepts": "hinge",
+      "targetSpanId": "D1",
+      "side": "R",
+      "capacity": 0
+    }
+  ],
+  "chainLinks": [
+    {
+      "id": "LNK-0404-1",
+      "parentStructureId": "STR-0404-A",
+      "parentSpanId": "A1",
+      "targetStructureId": "STR-0404-B",
+      "targetSpanId": "B1",
+      "loseSupportId": "B-L1"
+    }
+  ],
+  "counterweights": [
+    {
+      "id": "cw_a",
+      "weight": 3,
+      "slotIndices": [
+        0,
+        1
+      ],
+      "loads": {
+        "0": null,
+        "1": "C1"
+      },
+      "startSlot": 0
+    }
+  ],
+  "hazards": [],
+  "goals": {
+    "requiredReveals": [
+      "STR-0404-A",
+      "STR-0404-B",
+      "STR-0404-C",
+      "STR-0404-D"
+    ],
+    "requiredPaths": [
+      "bridge_0404_a",
+      "bridge_0404_b",
+      "bridge_0404_c",
+      "bridge_0404_d"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "extract",
+      "object": "key_a"
+    },
+    {
+      "action": "heave",
+      "object": "cw_a",
+      "toSlot": 1
+    },
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0404-H"
+    },
+    {
+      "action": "extract",
+      "object": "key_d"
+    }
+  ],
+  "referenceActions": 4
+}

@@ -1,0 +1,447 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-03-05",
+  "chapter": "CHAP-03",
+  "index": 5,
+  "titleKey": "level.LVL-03-05.title",
+  "title": "The Stair of Nine Pillars",
+  "tier": "Hard",
+  "type": "Challenge",
+  "estimatedMinutes": 7,
+  "parActions": 5,
+  "failEnabled": false,
+  "hazardsEnabled": false,
+  "music": "MUS-005",
+  "storyBefore": [
+    "STB-017"
+  ],
+  "storyAfter": [],
+  "echoTablet": "ECHO-03-05",
+  "archiveEntry": "ARC-017",
+  "stewardGoal": null,
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0305-A",
+      "name": "Stair Trestle",
+      "revealCapId": "CAP-STR-0305-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 1,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0305_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0305_a",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0305-B",
+      "name": "Second Landing",
+      "revealCapId": "CAP-STR-0305-B",
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "L",
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0305_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0305_b",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-B1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0305-C",
+      "name": "Third Landing",
+      "revealCapId": "CAP-STR-0305-C",
+      "spans": [
+        {
+          "id": "C1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "C-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_c"
+            },
+            {
+              "id": "C-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0305_c",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0305_c",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-C1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0305-D",
+      "name": "Fourth Landing",
+      "revealCapId": "CAP-STR-0305-D",
+      "spans": [
+        {
+          "id": "D1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "D-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "D-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0305_d",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0305_d",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-D1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0305-E",
+      "name": "Fifth Landing",
+      "revealCapId": "CAP-STR-0305-E",
+      "spans": [
+        {
+          "id": "E1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "E-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_e"
+            },
+            {
+              "id": "E-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "L",
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0305_e",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0305_e",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-E1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0305-F",
+      "name": "Sixth Landing",
+      "revealCapId": "CAP-STR-0305-F",
+      "spans": [
+        {
+          "id": "F1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "F-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "F-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "R",
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0305_f",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0305_f",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-F1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0305-G",
+      "name": "Seventh Landing",
+      "revealCapId": "CAP-STR-0305-G",
+      "spans": [
+        {
+          "id": "G1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "G-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "G-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0305_g",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0305_g",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-G1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_c",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "C-L1"
+    },
+    {
+      "id": "key_e",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "E-L1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0305-H",
+      "accepts": "hinge",
+      "targetSpanId": "C1",
+      "side": "R",
+      "capacity": 0
+    }
+  ],
+  "chainLinks": [
+    {
+      "id": "LNK-0305-1",
+      "parentStructureId": "STR-0305-A",
+      "parentSpanId": "A1",
+      "targetStructureId": "STR-0305-B",
+      "targetSpanId": "B1",
+      "loseSupportId": "B-L1"
+    },
+    {
+      "id": "LNK-0305-2",
+      "parentStructureId": "STR-0305-C",
+      "parentSpanId": "C1",
+      "targetStructureId": "STR-0305-D",
+      "targetSpanId": "D1",
+      "loseSupportId": "D-R1"
+    },
+    {
+      "id": "LNK-0305-3",
+      "parentStructureId": "STR-0305-E",
+      "parentSpanId": "E1",
+      "targetStructureId": "STR-0305-F",
+      "targetSpanId": "F1",
+      "loseSupportId": "F-L1"
+    }
+  ],
+  "counterweights": [
+    {
+      "id": "cw_a",
+      "weight": 3,
+      "slotIndices": [
+        0,
+        1
+      ],
+      "loads": {
+        "0": null,
+        "1": "A1"
+      },
+      "startSlot": 0
+    },
+    {
+      "id": "cw_b",
+      "weight": 3,
+      "slotIndices": [
+        0,
+        1
+      ],
+      "loads": {
+        "0": null,
+        "1": "G1"
+      },
+      "startSlot": 0
+    }
+  ],
+  "hazards": [],
+  "goals": {
+    "requiredReveals": [
+      "STR-0305-A",
+      "STR-0305-B",
+      "STR-0305-C",
+      "STR-0305-D",
+      "STR-0305-E",
+      "STR-0305-F",
+      "STR-0305-G"
+    ],
+    "requiredPaths": [
+      "bridge_0305_a",
+      "bridge_0305_b",
+      "bridge_0305_c",
+      "bridge_0305_d",
+      "bridge_0305_e",
+      "bridge_0305_f",
+      "bridge_0305_g"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "heave",
+      "object": "cw_a",
+      "toSlot": 1
+    },
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0305-H"
+    },
+    {
+      "action": "extract",
+      "object": "key_c"
+    },
+    {
+      "action": "extract",
+      "object": "key_e"
+    },
+    {
+      "action": "heave",
+      "object": "cw_b",
+      "toSlot": 1
+    }
+  ],
+  "referenceActions": 5
+}

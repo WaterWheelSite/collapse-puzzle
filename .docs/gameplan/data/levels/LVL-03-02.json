@@ -1,0 +1,292 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-03-02",
+  "chapter": "CHAP-03",
+  "index": 2,
+  "titleKey": "level.LVL-03-02.title",
+  "title": "The Tilted Carriage",
+  "tier": "Hard",
+  "type": "Standard",
+  "estimatedMinutes": 6,
+  "parActions": 4,
+  "failEnabled": false,
+  "hazardsEnabled": false,
+  "music": "MUS-005",
+  "storyBefore": [
+    "STB-014",
+    "STB-030"
+  ],
+  "storyAfter": [],
+  "echoTablet": "ECHO-03-02",
+  "archiveEntry": "ARC-014",
+  "stewardGoal": null,
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0302-A",
+      "name": "Tilted Trestle",
+      "revealCapId": "CAP-STR-0302-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 1,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0302_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0302_a",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0302-B",
+      "name": "Carriage Beam",
+      "revealCapId": "CAP-STR-0302-B",
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_b"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0302_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "bridge",
+              "landingSlot": "bridge_0302_b",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-B1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0302-C",
+      "name": "Axle Span",
+      "revealCapId": "CAP-STR-0302-C",
+      "spans": [
+        {
+          "id": "C1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "C-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "C-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": "L",
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0302_c",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0302_c",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-C1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0302-D",
+      "name": "Freight Span",
+      "revealCapId": "CAP-STR-0302-D",
+      "spans": [
+        {
+          "id": "D1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "D-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "D-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0302_d",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0302_d",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-D1",
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_b",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "B-L1"
+    },
+    {
+      "id": "fulcrum_a",
+      "kind": "fulcrum",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0302-H",
+      "accepts": "hinge",
+      "targetSpanId": "B1",
+      "side": "R",
+      "capacity": 0
+    }
+  ],
+  "chainLinks": [
+    {
+      "id": "LNK-0302-1",
+      "parentStructureId": "STR-0302-B",
+      "parentSpanId": "B1",
+      "targetStructureId": "STR-0302-C",
+      "targetSpanId": "C1",
+      "loseSupportId": "C-R1"
+    }
+  ],
+  "counterweights": [
+    {
+      "id": "cw_a",
+      "weight": 3,
+      "slotIndices": [
+        0,
+        1
+      ],
+      "loads": {
+        "0": null,
+        "1": "A1"
+      },
+      "startSlot": 0
+    },
+    {
+      "id": "cw_b",
+      "weight": 3,
+      "slotIndices": [
+        0,
+        1
+      ],
+      "loads": {
+        "0": null,
+        "1": "D1"
+      },
+      "startSlot": 0
+    }
+  ],
+  "hazards": [],
+  "goals": {
+    "requiredReveals": [
+      "STR-0302-A",
+      "STR-0302-B",
+      "STR-0302-C",
+      "STR-0302-D"
+    ],
+    "requiredPaths": [
+      "bridge_0302_a",
+      "bridge_0302_b",
+      "bridge_0302_c",
+      "bridge_0302_d"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "heave",
+      "object": "cw_a",
+      "toSlot": 1
+    },
+    {
+      "action": "pickup",
+      "object": "fulcrum_a"
+    },
+    {
+      "action": "place",
+      "object": "fulcrum_a",
+      "socket": "SOC-0302-H"
+    },
+    {
+      "action": "extract",
+      "object": "key_b"
+    },
+    {
+      "action": "heave",
+      "object": "cw_b",
+      "toSlot": 1
+    }
+  ],
+  "referenceActions": 4
+}

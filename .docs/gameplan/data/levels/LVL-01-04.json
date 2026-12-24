@@ -1,0 +1,166 @@
+{
+  "schema": "collapse-level/1",
+  "id": "LVL-01-04",
+  "chapter": "CHAP-01",
+  "index": 4,
+  "titleKey": "level.LVL-01-04.title",
+  "title": "The Listening Arch",
+  "tier": "Easy",
+  "type": "Relax",
+  "estimatedMinutes": 3,
+  "parActions": 2,
+  "failEnabled": false,
+  "hazardsEnabled": false,
+  "music": "MUS-003",
+  "storyBefore": [
+    "STB-004"
+  ],
+  "storyAfter": [],
+  "echoTablet": "ECHO-01-04",
+  "archiveEntry": "ARC-004",
+  "stewardGoal": null,
+  "endingChoice": false,
+  "structures": [
+    {
+      "id": "STR-0104-A",
+      "name": "Listening Arch",
+      "revealCapId": "CAP-STR-0104-A",
+      "spans": [
+        {
+          "id": "A1",
+          "selfWeight": 3,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "A-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "keyStone",
+              "objectId": "key_a"
+            },
+            {
+              "id": "A-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "bridge",
+              "landingSlot": "bridge_0104_a",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0104_a",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": "CAP-A1",
+          "childSpanIds": []
+        }
+      ]
+    },
+    {
+      "id": "STR-0104-B",
+      "name": "Listening Gallery",
+      "revealCapId": null,
+      "spans": [
+        {
+          "id": "B1",
+          "selfWeight": 4,
+          "fixedExtraLoad": 0,
+          "supports": [
+            {
+              "id": "B-L1",
+              "side": "L",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            },
+            {
+              "id": "B-R1",
+              "side": "R",
+              "capacity": 2,
+              "kind": "fixedPillar"
+            }
+          ],
+          "hingeSide": null,
+          "outcomes": {
+            "L": {
+              "result": "blocker",
+              "landingSlot": "blocker_0104_b",
+              "hazardLink": null
+            },
+            "R": {
+              "result": "blocker",
+              "landingSlot": "blocker_0104_br",
+              "hazardLink": null
+            }
+          },
+          "revealCapId": null,
+          "childSpanIds": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "key_a",
+      "kind": "keyStone",
+      "location": "support",
+      "supportId": "A-L1"
+    },
+    {
+      "id": "brace_a",
+      "kind": "brace",
+      "location": "rack"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOC-0104-1",
+      "accepts": "brace",
+      "targetSpanId": "B1",
+      "side": "R",
+      "capacity": 2
+    }
+  ],
+  "chainLinks": [
+    {
+      "id": "LNK-0104-1",
+      "parentStructureId": "STR-0104-A",
+      "parentSpanId": "A1",
+      "targetStructureId": "STR-0104-B",
+      "targetSpanId": "B1",
+      "loseSupportId": "B-R1"
+    }
+  ],
+  "counterweights": [],
+  "hazards": [],
+  "goals": {
+    "requiredReveals": [
+      "STR-0104-A"
+    ],
+    "requiredPaths": [
+      "bridge_0104_a"
+    ]
+  },
+  "hintSolution": [
+    {
+      "action": "pickup",
+      "object": "brace_a"
+    },
+    {
+      "action": "place",
+      "object": "brace_a",
+      "socket": "SOC-0104-1"
+    },
+    {
+      "action": "extract",
+      "object": "key_a"
+    }
+  ],
+  "referenceActions": 2
+}
